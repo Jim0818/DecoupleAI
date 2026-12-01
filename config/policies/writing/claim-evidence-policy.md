@@ -112,7 +112,7 @@ Harness, and context.
 
 ## Editorial Language Ladder
 
-Use the lowest public language that still tells the truth.
+Match the strength and attribution of a claim to its evidence. The phrases below illustrate those distinctions. A writer may explain a documented mechanism directly once its source and scope are clear.
 
 | Evidence position | Public wording allowed | Public wording forbidden |
 |---|---|---|
@@ -204,8 +204,6 @@ closure, and is outside `ending_policy`.
 - Source name — [domain.com](URL)
 - GitHub repository (Star count as of YYYY-MM-DD) — [github.com/org/repo](URL)
 - Paper — author / venue, year
-
-> Boundary note: static review only / no local run / performance numbers from official benchmark.
 ```
 
 Rules:
@@ -214,7 +212,6 @@ Rules:
 - One source per line; put the link at the end.
 - Star, release, pricing, benchmark, and version numbers need an as-of or
   accessed-at date when they affect the article.
-- The final blockquote states verification boundaries; do not add a new H2 for
-  "research boundary". Only `prose_structure_class=hard_technical` may use a visible H2 when that boundary is itself a genuine technical navigation layer.
+- Place a consequential limitation with the claim it qualifies. A shared note can cover a table or group of claims when readers need the same qualification to interpret them. Once that scope is clear, the reference list can end with its last source.
 - Never paste Source Consumption Report, Craft Review, local paths, run IDs, or
   internal artifact names into the public article.
