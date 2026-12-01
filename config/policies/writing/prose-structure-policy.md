@@ -23,9 +23,9 @@ Revision 2 由主管或受委派的写作员工结合读者任务判断结构；
 
 因此：
 
-- `continuous_editorial` 正文 narrative H2 必须为 0；H3/H4、`PART 01`、编号章节、`写在最后`/`总结`、独立粗体短行等不得作为 H2 替身。
-- `hard_technical` 允许 H2，但没有数量、篇幅或固定章节配额。使用正文 H2 时，最后一个 H2 必须恰为 `## 写在最后`，其下须有真正的收束段落；无 H2 时自然停止，不额外加标签。
-- revision 2 的参考资料采用无标题链接列表或脚注，不把参考区标题算成正文的最后一节。
+- `continuous_editorial` 正文 narrative H2 必须为 0；H3/H4、`PART 01`、编号章节、`写在最后`/`总结`等不得作为 H2 替身。单独加粗的一句判断可以原样保留。
+- `hard_technical` 允许 H2，但没有数量、篇幅或固定章节配额。最后一个正文 H2 可按实际问题命名，内容完成即可自然停止。
+- revision 2 的文末参考材料可用无标题来源列表、脚注，或二级标题“参考材料”“参考资料”“参考来源”或 “References”。参考区属于附属内容。
 - revision 1 的 `sectioned_editorial` 继续按原契约允许 H2，不追溯适用新收尾规则。
 
 ## 3. 不等于“没有结构”
@@ -41,7 +41,7 @@ Revision 2 由主管或受委派的写作员工结合读者任务判断结构；
 - `body_h2_policy=forbidden` 时，正文出现 Markdown H2 → blocking finding；
 - `narrative_subheading_policy=forbidden` 时，以 H3-H6 或明确伪标题代偿 → blocking finding；
 - `body_h2_policy=allowed` 时，H2 为零或有多个都不单独构成 finding；是否有用由 Reviewer 结合导航需要判断；
-- revision 2 的 `hard_technical` 一旦使用 H2，最后一个正文 H2 的标题和非空收束由脚本校验；
+- revision 2 的 `hard_technical` 一旦使用 H2，末节标题自由命名，末节应有实际内容；
 - fenced code 中出现 `##` 等字面内容不参与检测；
 - 发布元数据区不属于 narrative body，不参与正文标题检查。
 

@@ -30,4 +30,4 @@
 
 明确发布目标后使用 `PYTHONPATH=src python -m textpicos.content.publication --article <项目内正式稿> --target <明确发布路径>`；`--dry-run` 只验证，`--force` 仅用于已授权的目标覆盖，不能跳过运行完成和资源校验。
 
-写作员工根据稿件性质选择结构，无需用户填写新表：普通情报使用 `continuous_editorial`；需要分节展开机制、工程过程或技术步骤时使用 `hard_technical`。结构选择依次读取当前 run.metadata.prose_structure_class、文章 frontmatter.prose_structure_class，未提供时按 continuous_editorial。draft 对结构问题给出警告；final 按当前政策检查：continuous_editorial 不使用叙事 H2/H3 或伪标题，hard_technical 有 H2 时末节为“写在最后”且有实质正文。修改结构选择也须在当前授权范围内。
+写作员工根据稿件性质选择结构，无需用户填写新表：普通情报使用 `continuous_editorial`；需要分节展开机制、工程过程或技术步骤时使用 `hard_technical`。结构选择依次读取当前 run.metadata.prose_structure_class、文章 frontmatter.prose_structure_class，未提供时按 continuous_editorial。draft 对结构问题给出警告；final 依[正文结构政策](../../../config/policies/writing/prose-structure-policy.md)检查叙事标题；文末参考材料按附属内容处理。修改结构选择也须在当前授权范围内。

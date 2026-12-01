@@ -208,7 +208,7 @@ closure, and is outside `ending_policy`.
 
 Rules:
 
-- Use the fixed heading `## 参考材料`.
+- A closing source list may use a reference heading, a heading-free list, or footnotes. See the [prose structure policy](prose-structure-policy.md) for supported reference headings.
 - One source per line; put the link at the end.
 - Star, release, pricing, benchmark, and version numbers need an as-of or
   accessed-at date when they affect the article.
